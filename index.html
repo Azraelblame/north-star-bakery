@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
@@ -18,15 +19,23 @@
     </nav>
   </header>
   <main>
-    <h1>Welcome to North Star Bakery</h1>
-    <img src="media/bakery-storefront_c.png" width="360"
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Welcome to North Star Bakery</h1>
+        <p>Stop by for handmade treats and a warm neighborhood welcome.</p>
+        <p><a class="button" href="products.html">Explore our baked goods</a></p>
+      </div>
+      <div class="hero-media">
+        <img src="media/bakery-storefront_c.png" width="360"
       alt="Bakery storefront with bread displayed in the window">
-    <p>Stop by for handmade treats and a warm neighborhood welcome.</p>
+      </div>
+    </section>
+    <div class="cards">
     <section>
       <h2>What we're known for</h2>
       <p>Fresh breads, buttery pastries and cakes for special occasions.</p>
     </section>
-    <section>
+    <section class="featured">
       <h2>Featured item of the week: Cookies</h2>
       <picture>
         <source media="(min-width: 700px)"
@@ -40,8 +49,9 @@
       <h2>Visit us</h2>
       <p>Find us on Main Street in the neighborhood shopping district.</p>
       <p>Monday to Saturday: 7 a.m. to 4 p.m. Sunday: Closed.</p>
-      <p><a href="contact.html">Request a preorder</a></p>
+      <p><a class="button" href="contact.html">Request a preorder</a></p>
     </section>
+    </div>
   </main>
   <footer>
     <p>&copy; 2026 North Star Bakery</p>
