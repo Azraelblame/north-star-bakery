@@ -185,3 +185,18 @@ footer {
   .contact-layout > section:first-child { flex: 2; }
   .contact-layout > section:last-child { flex: 1; }
 }
+
+/* Touchstone 4: favorites and validation feedback */
+[hidden] { display: none !important; }
+.favorites-panel { margin-top: 1.5rem; }
+.favorites-count { font-weight: bold; color: var(--brown); }
+.favorite-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin: 1rem 0; }
+.favorite-actions button { max-width: 100%; text-align: left; }
+.favorite-actions button[aria-pressed="true"] {
+  background: var(--peach);
+  color: var(--charcoal);
+  border-color: var(--brown);
+}
+.field-error { display: block; color: var(--brown); font-size: .9rem; font-weight: bold; margin-top: .35rem; }
+[aria-invalid="true"] { border: 2px solid var(--brown); box-shadow: 0 0 0 2px var(--peach); }
+.form-status { margin-top: 1rem; font-weight: bold; }
