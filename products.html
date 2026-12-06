@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
@@ -20,16 +21,19 @@
   <main>
     <h1>Our bakery products</h1>
     <p>Browse our handmade baked goods and sample price ranges.</p>
-    <section>
+    <div class="cards">
+    <section class="wide">
       <h2>Breads</h2>
-      <img src="media/bakery-bread_c.png" width="300"
-        alt="Assorted crusty bread loaves on display">
       <p>Sourdough, whole wheat and daily bread. $5 to $10 per loaf.</p>
-      <figure>
+      <div class="product-images">
+        <img src="media/bakery-bread_c.png" width="300"
+        alt="Assorted crusty bread loaves on display">
+        <figure>
         <img src="media/bakery-signature-loaf_c.png" width="300"
           alt="Round flour-dusted loaf resting on a cloth">
         <figcaption>Our Signature Loaf: a rustic bread for sharing.</figcaption>
       </figure>
+      </div>
     </section>
     <section>
       <h2>Pastries</h2>
@@ -38,8 +42,9 @@
     <section>
       <h2>Cakes</h2>
       <p>Celebration cakes made to order. $30 to $65 per cake.</p>
-      <p><a href="contact.html">Ask about a cake or preorder</a></p>
+      <p><a class="button" href="contact.html">Ask about a cake or preorder</a></p>
     </section>
+    </div>
   </main>
   <footer>
     <p>&copy; 2026 North Star Bakery</p>
