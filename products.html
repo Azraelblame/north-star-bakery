@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -21,6 +22,16 @@
   <main>
     <h1>Our bakery products</h1>
     <p>Browse our handmade baked goods and sample price ranges.</p>
+    <section id="favorites-panel" class="favorites-panel" hidden>
+      <h2>My bakery favorites</h2>
+      <p>Save items you like and use your list to prepare a preorder.</p>
+      <p id="favorites-count" class="favorites-count"></p>
+      <p id="favorites-empty">No favorites yet.</p>
+      <ul id="favorites-list"></ul>
+      <p id="favorites-status" role="status"></p>
+      <a id="favorites-preorder" class="button" href="contact.html?favorites=1" hidden>Preorder my favorites</a>
+    </section>
+    <noscript><p>Enable JavaScript to save bakery favorites.</p></noscript>
     <div class="cards">
     <section class="wide">
       <h2>Breads</h2>
@@ -34,14 +45,20 @@
         <figcaption>Our Signature Loaf: a rustic bread for sharing.</figcaption>
       </figure>
       </div>
+      <div class="favorite-actions" hidden><button type="button" data-favorite="loaf" aria-pressed="false">Save Signature Loaf</button></div>
     </section>
     <section>
       <h2>Pastries</h2>
       <p>Croissants, muffins and cookies. $2 to $5 each.</p>
+      <div class="favorite-actions" hidden>
+        <button type="button" data-favorite="croissant" aria-pressed="false">Save Croissant</button>
+        <button type="button" data-favorite="cookies" aria-pressed="false">Save Cookies</button>
+      </div>
     </section>
     <section>
       <h2>Cakes</h2>
       <p>Celebration cakes made to order. $30 to $65 per cake.</p>
+      <div class="favorite-actions" hidden><button type="button" data-favorite="cake" aria-pressed="false">Save Celebration Cake</button></div>
       <p><a class="button" href="contact.html">Ask about a cake or preorder</a></p>
     </section>
     </div>
